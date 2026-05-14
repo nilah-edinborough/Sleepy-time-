@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body >
+    <header>
+        <h1 class="poo"> SLEEPYTIME</h1>
+        <nav>
+        <ul>
+        <li><a href="frontpage.html">home</a></li>
+        <li><a href="product.html">product</a></li>
+        <li><a href="info.html">about </a></li> </ul>
+        
+    </nav>.
+
+    </header>
+    <main>
+        <section class="header">
+            <h1>Contact Us</h1>
+            <p>We wanna hear from you!</p>
+        </section>
+
+        <div class="contact-container">
+            <h2>Send a Message</h2>
+
+            <form onsubmit="sendMessage(event)">
+                <input type="text" placeholder="Your Name" required />
+                <input type="email" placeholder="Your Email" required />
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+            <p class="success" id="successMsg">✅ Message sent successfully!</p>
+     
+</div>
+    </main>
+
+    <footer>
+        <p>© 2026 Your Brand</p>
+    </footer>
+
+    <script>
+        function sendMessage(e) {
+            e.preventDefault();
+            document.getElementById("successMsg").style.display = "block";
+        }
+          </script>
+</body>
+</html>

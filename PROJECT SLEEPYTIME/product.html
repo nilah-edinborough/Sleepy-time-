@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>product</title>
+    <link rel="stylesheet" href="STYLE.CSS" />
+    <link rel="stylesheet" href="INDEX.HTML" />
+</head>
+<body class="dark-mode">
+  <header>
+    <h1 class="poo">SLEEPYTIME</h1>
+    <nav>
+      <ul>
+        <li><a href="frontpage.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="info.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="grid">
+      <div class="card">
+        <h3>Regular Bundle</h3>
+        <p>Pack of 1 (12 serums - 8 ounces per serum): $25.04</p>
+        <input type="checkbox" value="REGULAR" />
+      </div>
+      <div class="card">
+        <h3>Plus Bundle</h3>
+        <p>Pack of 2 (24 serums - 8 ounces per serum)$40</p>
+        <input type="checkbox" value="PLUS" />
+      </div>
+      <div class="card">
+        <h3>Super Bundle</h3>
+        <p>Pack of 3 (36 serums - 8 ounces per serum):$74.07</p>
+        <input type="checkbox" value="SUPER" />
+      </div>
+      <div class="card">
+        <h3>Deluxe Bundle</h3>
+        <p>Pack of 4 (48 serums - 8 ounces per serum): $96.02</p>
+        <input type="checkbox" value="DELUXE" />
+      </div>
+    </div>
+    <button class="buy" onclick="buyItems()">Buy Selected</button>
+    <script>
+      function buyItems() {
+        const selected = [];
+        document
+          .querySelectorAll('input[type="checkbox"]:checked')
+          .forEach(item => selected.push(item.value));
+        // Save selected bundles in localStorage
+        localStorage.setItem("cart", JSON.stringify(selected));
+        // Redirect to results page
+        window.location.href = "results.html";
+      }
+    </script>
+    <script>
+const cart = JSON.parse(localStorage.getItem("cart")) || [];
+const list = document.getElementById("list");
+
+if (cart.length === 0) {
+  list.innerHTML = "<p>No items selected.</p>";
+} else {
+  cart.forEach(item => {
+    const li = document.createElement("li");
+    li.textContent = item;
+    list.appendChild(li);
+  });
+}
+</script>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+  </main>
+  <h1>here is what your getting!</h1>
+  <div style="display: flex; justify-content: center;">
+  <img class="fade-in"src="data:image/webp;base64,UklGRnAFAABXRUJQVlA4IGQFAADwHQCdASqNALwAPp1KoUylpCMipHZo8LATiWdu3sSOC+LHQEoZ73HfV/Nji/+lx1eCPgH/W+QAMdLIeR4yqL10VGUQRkCrtURSbq0439jxOYsONjwTF7Q1pWi3w79bolKCSw2W2rVXBNJx9uuJwtdbE5HytaT0cFx2p6HD3kWUwGfEhhjP2AOpne55LNNDMR1kwubOYWWLtwwWRXdnwr/FnWE5MtjaJLXhrbRjwxG9GBcAE+k/GEqS6D3AWRXL05NxZAYDUdYkAPDXi2j7SwiUEywHSzM5aNcH1Od4au3yiWPQYw+tRiVGd58tLzX3t5fQu/zNkMSkAAD+7xrFMe8oGFjbKoDgLi7TRixtLHI2Rz0c+NtJJ1tv2JCQd+mIJwwL+skNe8kHbHnSVPQkjh+vlzcgLz4r8+1HEj6oFjsMAxj3Iav8jfRCfhMgjGUuCZ5RTE/4mnpGe+HqLXqBhvXeF/d+vBS+23+XhFQGqr1/hI83U81Bv95EA0mUVHzH6Uyj+rO72VD4Eei7LlVLD2Mal1Qa02dWhsuWL5D9c4zPh5u0obcTM4TncOC3akGHwY3lUnEQ0iyn93jWAPITs3MeyyAd81zXhjxOUSVojDcdWg7QN7WqrASN/LbMmmDKr5KA5N+X0gJ+P88lyaR2St79Ma3yH1LpGFSMVOYxAJDpfm3Me20QYZyo99AtJX4yXwFBeFV4bDkz925rwb4kVefBRvEMGY927S2YSowOGpAUxIxwRsIArxMK4vcc0p8njFZSCEdkDYKo0sPPlKNxj0prJDtY3XMtXWV27oyKhNYmm6wqBwQK48dF2gX8gS7/D9TJjY0DSYCP7fkdZ/Coinx+4iHvxK0ZHM/hOEXz4qol+iBai5kamtU9nYRRta1/8LlOaOy4/ZhbklnesXzJiDotW/g0W3BLE9BxrRwrQk/Ih+mu6BpeJFDyZmqIe231qJDEq480fe6uh518aYcEdahXFyvoUIN94gwZ8/9zxHLjWBkXF2FlhtFr0orBCvZU4RMwb7f/Hge8lisMBbIz7KT54/Q5uypTgdWdYOVfehQ+MIQm3PGJvq9SIds7tUs8xfZz1e/Gyv8Cg/IeFv54q5rnZFqIc5nTYkdaCnydCChfrycqEq/kkkRoyEDISTZT6mIswYX4SAbrOGZ2+QNv8J5h6R8lshBHhT3dmFWRZER5KNhQP7rA8A1IpomZyvwXJGFWfkm/MUfK4ggnfJ/yqAdA/R6QcmQrZAt/fanzFWPfAg5FTvXzw4eobxB9psRxlEqE4+g25ZPX+8V9LLY+VQndU8b7qc4JHg6O3F/avM1DNDiRWVjepX7qTGMzobtL9UE+Z1nL8aIPJNuH8hj9B82HtM7mrqltD/bo6Q7iYicPeOF6djWQmCvMS9nC5UNi8+1/zkkK/uHXOO8rUQKJOEYiMevu4KRjNRXAVakBUfBQziHC8rgtrBqEZZkq4hMVEtWPYGsEaVvIiSSL1OGHb4HzO9M8RA/PX3pdvE66xgKfXLjj+8MBbY0ZmxAMLtVB/ebqaz3NOiRNc0IE/RrVqhxOaB7uKkZZHgnqEqm/OYmocMiZ4qu6Gw7i06X+Kv1OkC7tlawfkGbx5/NestRkVsRA8nt0BSbhGAOWsAA/5c6lKUjZ/cACDZ2xPcZVtTcXVs2jd2YXdUZf4o4+gQtSw4fZ7SVlV+LHfE3hsh1wtqANHg0OLo/Pa7MGIcRlkZGKnS3pEmFbVOgIbisKSUaM6ungkURrK7t/W3QM8fIICTmI+MxDCthf7oa0Y78+OYOBQsc+Msv77HYpG6hxohAxTVKorMz+qe1wr2K52lblq7yo9TkAAAA=">
+</div>
+<img src="download.png" class="clouds">
+</body>
+</html>

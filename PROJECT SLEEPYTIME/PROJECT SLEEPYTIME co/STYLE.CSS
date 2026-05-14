@@ -1,0 +1,180 @@
+h1, h2 {
+  font-family: 'Young Serif', serif;
+    text-align-last: center;
+    font: size 100px;;
+    background-color: #0A2463;
+    color: #e2e2e2;
+}
+p {
+    text-align: center;
+
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+button{
+    margin-inline: calc();
+    text-align: center;
+    margin-top: 15;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 4;
+    border:#0A2463;
+    
+}
+
+header {
+  padding: 30px;
+  text-align: center;
+  border-bottom: 1px solid #175082;
+}
+.kirk {
+  margin: 0;
+  font-size: large;
+
+}
+footer{
+    padding: 10px;
+    background-color: #175082;
+}
+h1{
+    padding: 15px;
+}
+li{
+    padding: 20px;
+    background-color: #0A2463;
+    font-family: cursive;
+    color:  #e2e2e2;
+}
+p{
+    background-color: #175082
+    font-family: cursive;
+    color:  #e2e2e2;
+}
+#lolz{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            background-color: #e2e2e2;
+            text-align: center;
+            font-size: xx-large;
+        }
+        .loli{
+            height: 20px; ;
+        }
+        #container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 400px;
+            background-color: #0A2463
+                }
+        #container div{
+            height: 370px;
+            width: 355px;
+            background-color: #175082;
+            margin: 60px;
+        }
+
+        #containers{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 400px;
+            background-color: powderblue
+                }
+        #containers div{
+            height: 370px;
+            width: 355px;
+            background-color: palevioletred;
+            margin: 60px;
+        }
+         :root {
+           --insane-purple: #175082;
+           --dark-blue: #0A2463;
+           --grey-white: #e2e2e2;
+       }
+       /* 90% Royal Blue Theme */
+       body {
+           background-color: var(--insane-purple);
+           color: #e2e2e2;
+           font-family: 'Inter', system-ui, -apple-system, sans-serif;
+           scroll-behavior: smooth;
+       }
+       .bg-insane-purple { background-color: var(--insane-purple); }
+       .text-insane-purple { color: var(--insane-purple); }
+       .border-insane-purple { border-color: var(--insane-purple); }
+      
+       .card {
+           background: rgba(255, 255, 255, 0.05);
+           border: 1px solid rgba(255, 255, 255, 0.1);
+           border-radius: 16px;
+           backdrop-filter: blur(10px);
+       }
+
+
+       .btn-white {
+           background-color: white;
+           color: var(--royal-blue);
+           transition: all 0.3s ease;
+       }
+       .btn-white:hover {
+           background-color: #e2e8f0;
+           transform: translateY(-2px);
+       }
+
+
+       .timer-display {
+           font-variant-numeric: tabular-nums;
+           font-size: 6rem;
+           font-weight: 800;
+           color: white;
+       }
+
+
+       .tab-active {
+           border-bottom: 3px solid var(--grey-white);
+           color: var(--grey-white);
+           font-weight: 700;
+       }
+
+
+       /* Focus mode overlay */
+       .focus-mode-active {
+           position: fixed;
+           top: 0; left: 0;
+           width: 100vw; height: 100vh;
+           z-index: 9999;
+           background: var(--insane-purple);
+           display: flex;
+           flex-direction: column;
+           align-items: center;
+           justify-content: center;
+       }
+
+
+       .fade-in {
+           animation: fadeIn 0.6s ease-out;
+       }
+       @keyframes fadeIn {
+           from { opacity: 3; transform: translateY(70px); }
+           to { opacity: 1; transform: translateY(0); }
+       }
+
+
+       input, select {
+           background: rgba(255, 255, 255, 0.1);
+           border: 1px solid rgba(255, 255, 255, 0.2);
+           color: var(--grey-white);
+       }
+       input::placeholder {
+           color: rgba(255, 255, 255, 0.5);
+       }
+       img {
+        align-self: ;
+       }
